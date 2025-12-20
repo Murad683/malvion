@@ -1,0 +1,11 @@
+# Blocked domains (takes precedence over allowlist)
+# Lines starting with # are ignored.
+
+# SSRF/local metadata/IPs
+localhost
+127.0.0.1
+*.local
+*.internal
+
+# Cloud metadata endpoints
+169.254.169.254

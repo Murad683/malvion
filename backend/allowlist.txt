@@ -1,0 +1,14 @@
+# Allowed domains for safe URL downloads (one per line)
+# Lines starting with # are ignored.
+
+# Common safe examples
+*.microsoft.com
+*.github.com
+*.youtube.com
+example.com
+
+# Academic institutions
+*.ox.ac.uk
+
+# Threat intel feeds (if needed)
+bazaar.abuse.ch
